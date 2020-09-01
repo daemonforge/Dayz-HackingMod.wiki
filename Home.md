@@ -7,7 +7,7 @@
 ```json
 {
     "ConfigVersion": "1",
-	"Notification": 2,
+    "Notification": 2,
     "HackableItems": [
         {
             "Type": "tent",
