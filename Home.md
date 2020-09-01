@@ -1,7 +1,13 @@
 # Welcome to the Dayz-HackingMod wiki!
 
 ## How to Hack
-
+Hacking like in real life is not going to be as easy as using brute force, so here its the same.
+To hack there are 3 steps
+- 1st - Find your self a tablet and the required batteries for the object you want to hack
+- 2nd - Start the hack by going up to the target and holding start hack this may take some time as you are setting up the hack
+- 3rd - you now need to keep the tablet in your hands to ensure that the hacking doesn't get interrupted, as well as ensure you don't go more than 10 meters from the target or your tablet will lose its connection
+- Last - The hack will complete and the door/tent will unlock and your tablet will gain some damage.
+Note: If you hacking get interrupted don't panic you can just go up and resume it, and it will start where you left off
 
 ## Config File
 Read here for details on how to configure the mod
