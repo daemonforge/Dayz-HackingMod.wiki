@@ -31,7 +31,7 @@ This is the amount of time in seconds for you to start/initiate the hack (how lo
 This is the amount of time in seconds that the hacking takes to complete after the competition of start time.
 
 #### Batteries
-This is the number of batteries required to be in the tablet in order to hack the object, this is also the number of batteries that will be destroyed on the completion of the hack
+This is the number of batteries required to be in the tablet in order to hack the object, this is also the number of batteries that will be destroyed on the completion of the hack, This can't be more than 5 as there are only 5 Battery Slots
 
 #### TabletDamage
 This is the amount of damage (out of 100 health) that will be done to the tablet upon completion of the hack
