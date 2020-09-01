@@ -33,7 +33,7 @@ This is the amount of damage (out of 100 health) that will be done to the tablet
 #### ChanceOfInterrupt
 This is a random chance that the hacking will interrupt, this is calculated every 2 Seconds so keep this number low 0.01 is a 1% chance.
 
-
+### Default Config
 ```json
 {
     "ConfigVersion": "1",
@@ -82,6 +82,36 @@ This is a random chance that the hacking will interrupt, this is calculated ever
     ],
     "ScriptLogging": 0
 }
+```
+
+#### More Doors Objects
+This is an example of how it can work with more doors with the last one matching to all remaining MoreDoors
+```json
+       {
+            "Type": "MoreDoorVault",
+            "StartTime": 120,
+            "HackingTime": 1800,
+            "Batteries": 2,
+            "TabletDamage": 15,
+            "ChanceOfInterrupt": 0.01
+        },
+        {
+            "Type": "MoreDoorSmallMetal",
+            "StartTime": 90,
+            "HackingTime": 1200,
+            "Batteries": 3,
+            "TabletDamage": 15,
+            "ChanceOfInterrupt": 0.01
+        },
+        {
+            "Type": "MoreDoor",
+            "StartTime": 60,
+            "HackingTime": 900,
+            "Batteries": 5,
+            "TabletDamage": 15,
+            "ChanceOfInterrupt": 0.01
+        }
+
 ```
 
 ## Types.xml
