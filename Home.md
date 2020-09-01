@@ -4,6 +4,36 @@
 
 
 ## Config File
+Read here for details on how to configure the mod
+### ConfigVersion
+This is the configs, version number used to help ensure smooth updates between mod versions
+### Notification
+0 - Native Notification System
+1 - Ingame Chat Notification 
+2 - Hacking Mod Notification
+
+### HackableItems
+This is a list of Items/Objects that the hacking tablet will be able to hack you can add as many items as you wish, this list is checked from top to bottom so always list items from most specific to least specific.
+
+#### Type
+This is the Type Search Name, this searches the Items Type so for instance MediumTent, LargeTent and CarTent all contain "Tent" so you can use "tent" as your search term and match anything with tent in the name, or you can add each item separately to give different Hack Times/Conditions for each.
+
+#### StartTime
+This is the amount of time in seconds for you to start/initiate the hack (how long the player has to hold left click)
+
+#### HackingTime
+This is the amount of time in seconds that the hacking takes to complete after the competition of start time.
+
+#### Batteries
+This is the number of batteries required to be in the tablet in order to hack the object, this is also the number of batteries that will be destroyed on the completion of the hack
+
+#### TabletDamage
+This is the amount of damage (out of 100 health) that will be done to the tablet upon completion of the hack
+
+#### ChanceOfInterrupt
+This is a random chance that the hacking will interrupt, this is calculated every 2 Seconds so keep this number low 0.01 is a 1% chance.
+
+
 ```json
 {
     "ConfigVersion": "1",
